@@ -1,0 +1,21 @@
+# Crawling Configuration
+crawling:
+  max_pages: 100
+  max_depth: 3
+  delay_between_requests: 1.0
+  
+# Scraping Configuration  
+scraping:
+  timeout: 30
+  retries: 3
+  
+# Content Configuration
+content:
+  min_content_length: 100
+  remove_navigation: true
+  
+# Chunking Configuration
+chunking:
+  strategy: semantic
+  chunk_size: 1000
+  overlap: 100
